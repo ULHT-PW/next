@@ -1,7 +1,7 @@
 export async function GET() {
 
     // Obter dados da API externa
-    const url = 'https://official-joke-api.appspot.com/jokes/random/400'
+    const url = 'https://jokes.pw.deisi.ulusofona.pt/api/jokes'
     const res = await fetch(url)
 
     if(!res.ok)

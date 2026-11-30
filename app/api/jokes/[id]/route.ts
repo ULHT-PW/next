@@ -6,9 +6,13 @@ export async function GET(
     const { id } = await params;
 
     // Obter os dados da API
-    const url = 'https://official-joke-api.appspot.com/jokes/' + id
+    const url = 'https://jokes.pw.deisi.ulusofona.pt/api/jokes/' + id
 
     const res = await fetch(url)
+
+    if(!res.ok)
+        return Response.json("Erro", {status: res.status})
+
     const data = await res.json()
 
     // Enviar os dados para o frontend
